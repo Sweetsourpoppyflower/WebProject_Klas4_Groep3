@@ -1,0 +1,6 @@
+@WebProject_Klas4_Groep3_HostAddress = http://localhost:5233
+
+GET {{WebProject_Klas4_Groep3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
